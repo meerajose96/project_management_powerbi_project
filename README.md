@@ -32,3 +32,13 @@ The dashboard helps monitor financial and physical progress, track project miles
 - Interactive Dashboard Design
 
 
+## Dashboard Highlights
+
+- Interactive dashboard with dynamic visualizations.
+- Field parameters to switch between Financial, Physical, and Progress views.
+- Bookmark-based filter panel and Clear All functionality.
+- District-wise drillthrough to explore detailed project information.
+- KPI cards for tracking project count, awarded amount, and expenditure.
+
+
+
