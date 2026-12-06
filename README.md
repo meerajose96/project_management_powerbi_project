@@ -51,6 +51,22 @@ The dashboard helps monitor financial and physical progress, track project miles
 - KPI cards for tracking project count, awarded amount, and expenditure.
 
 
+## Skills Demonstrated
+
+- Data Cleaning and Transformation
+- Data Modelling and Relationships
+- DAX Measures and Calculated Columns
+- Conditional Categorization and Sorting
+- Field Parameters
+- Interactive Dashboard Design
+- KPI Reporting
+- Bookmark Navigation
+- Drillthrough Implementation
+- Data Visualization
+- Business Analysis
+- Dashboard User Experience (UX)
+
+
 ## Dashboard Screenshots
 
 ### Main Dashboard
