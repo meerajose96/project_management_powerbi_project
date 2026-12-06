@@ -9,3 +9,16 @@ This project focuses on providing a consolidated view of project performance thr
 The dashboard helps monitor financial and physical progress, track project milestones, analyze risks, and identify pending activities.
 
 
+## Key Features
+
+- Financial and Physical Progress Analysis
+- Project Milestone Tracking
+- Project Status and Pending Activity Analysis
+- Awarded Amount vs. Expenditure Analysis
+- Risk Analysis and Resolution Tracking
+- Budget Allocation Analysis
+- Project Progress Funnel
+- Interactive Slicers and Filter Panel
+- District-wise Project Details Drillthrough
+
+
