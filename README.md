@@ -22,3 +22,13 @@ The dashboard helps monitor financial and physical progress, track project miles
 - District-wise Project Details Drillthrough
 
 
+## Tools & Technologies
+
+- Microsoft Power BI
+- Power Query
+- DAX
+- Data Modelling
+- Data Visualization
+- Interactive Dashboard Design
+
+
