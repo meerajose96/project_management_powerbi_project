@@ -67,6 +67,15 @@ The dashboard helps monitor financial and physical progress, track project miles
 - Dashboard User Experience (UX)
 
 
+## Future Improvements
+
+- Integration with live project data sources.
+- Automated data refresh.
+- Advanced project performance analysis.
+- Predictive risk analysis.
+- Enhanced reporting and monitoring capabilities.
+
+
 ## Dashboard Screenshots
 
 ### Main Dashboard
