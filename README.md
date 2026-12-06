@@ -76,7 +76,12 @@ The dashboard helps monitor financial and physical progress, track project miles
 
 ![Project Management Dashboard - Additional View](project_management_projectdetails.png)
 
-## Project Demo
 
-[Watch the Dashboard Demo](project_management_dashboard.mp4)
+## Live Dashboard Demo
+
+Watch the dashboard demonstration here:
+
+[Watch the Project Management Dashboard Demo on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7501901877052223488/)
+
+
 
