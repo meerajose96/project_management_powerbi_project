@@ -9,6 +9,16 @@ This project focuses on providing a consolidated view of project performance thr
 The dashboard helps monitor financial and physical progress, track project milestones, analyze risks, and identify pending activities.
 
 
+##  Project Objectives
+
+- Monitor project implementation and progress.
+- Analyse financial and physical performance.
+- Track project milestones and pending activities.
+- Evaluate budget allocation and expenditure.
+- Identify and monitor project risks.
+- Develop an interactive dashboard to support data-driven decision-making.
+
+
 ## Key Features
 
 - Financial and Physical Progress Analysis
