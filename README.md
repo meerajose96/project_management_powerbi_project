@@ -41,4 +41,14 @@ The dashboard helps monitor financial and physical progress, track project miles
 - KPI cards for tracking project count, awarded amount, and expenditure.
 
 
+## Dashboard Screenshots
+
+### Main Dashboard
+
+![Project Management Dashboard](project_management_dashboard.png)
+### Additional Dashboard View
+
+![Project Management Dashboard - Additional View](project_management_projectdetails.png)
+
+
 
