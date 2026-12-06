@@ -93,4 +93,20 @@ Watch the dashboard demonstration here:
 [Watch the Project Management Dashboard Demo on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7501901877052223488/)
 
 
+---
+
+## 👩‍💻 Author
+
+**Meera Jose**
+
+Data Analyst | Finance Professional | Excel | Power BI | SQL | Python | Tableau
+
+📧 LinkedIn: [www.linkedin.com/in/meerajose96](https://www.linkedin.com/in/meerajose96/)
+
+---
+
+⭐ If you found this project interesting, please consider giving it a star!
+
+
+
 
